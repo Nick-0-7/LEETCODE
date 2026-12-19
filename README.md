@@ -241,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2409-count-days-spent-together](https://github.com/Nick-0-7/LEETCODE/tree/master/2409-count-days-spent-together) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Nick-0-7/LEETCODE/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2515-shortest-distance-to-target-string-in-a-circular-array](https://github.com/Nick-0-7/LEETCODE/tree/master/2515-shortest-distance-to-target-string-in-a-circular-array) |
+| [3114-latest-time-you-can-obtain-after-replacing-characters](https://github.com/Nick-0-7/LEETCODE/tree/master/3114-latest-time-you-can-obtain-after-replacing-characters) |
 | [3168-minimum-number-of-chairs-in-a-waiting-room](https://github.com/Nick-0-7/LEETCODE/tree/master/3168-minimum-number-of-chairs-in-a-waiting-room) |
 ## Dynamic Programming
 |  |
@@ -257,6 +258,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2951-find-the-peaks](https://github.com/Nick-0-7/LEETCODE/tree/master/2951-find-the-peaks) |
+| [3114-latest-time-you-can-obtain-after-replacing-characters](https://github.com/Nick-0-7/LEETCODE/tree/master/3114-latest-time-you-can-obtain-after-replacing-characters) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Nick-0-7/LEETCODE/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Nick-0-7/LEETCODE/tree/master/3483-unique-3-digit-even-numbers) |
 ## Trie
