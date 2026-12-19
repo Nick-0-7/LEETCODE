@@ -202,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0605-can-place-flowers](https://github.com/Nick-0-7/LEETCODE/tree/master/0605-can-place-flowers) |
 | [0881-boats-to-save-people](https://github.com/Nick-0-7/LEETCODE/tree/master/0881-boats-to-save-people) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Nick-0-7/LEETCODE/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [1736-latest-time-by-replacing-hidden-digits](https://github.com/Nick-0-7/LEETCODE/tree/master/1736-latest-time-by-replacing-hidden-digits) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Nick-0-7/LEETCODE/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Nick-0-7/LEETCODE/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Nick-0-7/LEETCODE/tree/master/3723-maximize-sum-of-squares-of-digits) |
@@ -234,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0520-detect-capital](https://github.com/Nick-0-7/LEETCODE/tree/master/0520-detect-capital) |
 | [1003-check-if-word-is-valid-after-substitutions](https://github.com/Nick-0-7/LEETCODE/tree/master/1003-check-if-word-is-valid-after-substitutions) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Nick-0-7/LEETCODE/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [1736-latest-time-by-replacing-hidden-digits](https://github.com/Nick-0-7/LEETCODE/tree/master/1736-latest-time-by-replacing-hidden-digits) |
 | [1844-replace-all-digits-with-characters](https://github.com/Nick-0-7/LEETCODE/tree/master/1844-replace-all-digits-with-characters) |
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/Nick-0-7/LEETCODE/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Nick-0-7/LEETCODE/tree/master/2108-find-first-palindromic-string-in-the-array) |
