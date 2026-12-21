@@ -1,17 +1,20 @@
 class Solution {
     public int minSwaps(String s) {
-        int balance = 0;
-        int max = 0;
+        Stack<Character> st = new Stack<>();
+        int count = 0;
 
-        for (char c : s.toCharArray()) {
-            if (c == '[')
-                balance++;
-            else
-                balance--;
-
-            max = Math.max(max, -balance);
+        for (char ch : s.toCharArray()) {
+            if (ch == '[') {
+                st.push(ch);
+            } 
+            else if (!st.isEmpty()) {
+                st.pop();
+            } 
+            else {
+                count++;
+            }
         }
 
-        return (max + 1) / 2;
+        return (count + 1) / 2;
     }
 }
