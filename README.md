@@ -135,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Nick-0-7/LEETCODE/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/Nick-0-7/LEETCODE/tree/master/0048-rotate-image) |
 | [0067-add-binary](https://github.com/Nick-0-7/LEETCODE/tree/master/0067-add-binary) |
+| [0070-climbing-stairs](https://github.com/Nick-0-7/LEETCODE/tree/master/0070-climbing-stairs) |
 | [0836-rectangle-overlap](https://github.com/Nick-0-7/LEETCODE/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/Nick-0-7/LEETCODE/tree/master/0877-stone-game) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Nick-0-7/LEETCODE/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -278,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Nick-0-7/LEETCODE/tree/master/0022-generate-parentheses) |
+| [0070-climbing-stairs](https://github.com/Nick-0-7/LEETCODE/tree/master/0070-climbing-stairs) |
 | [0115-distinct-subsequences](https://github.com/Nick-0-7/LEETCODE/tree/master/0115-distinct-subsequences) |
 | [0877-stone-game](https://github.com/Nick-0-7/LEETCODE/tree/master/0877-stone-game) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Nick-0-7/LEETCODE/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
@@ -384,4 +386,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3024-type-of-triangle](https://github.com/Nick-0-7/LEETCODE/tree/master/3024-type-of-triangle) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Nick-0-7/LEETCODE/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
