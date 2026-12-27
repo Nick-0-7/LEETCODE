@@ -151,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3870-count-commas-in-range](https://github.com/Nick-0-7/LEETCODE/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/Nick-0-7/LEETCODE/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Nick-0-7/LEETCODE/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/Nick-0-7/LEETCODE/tree/master/3894-traffic-signal-color) |
 | [3945-digit-frequency-score](https://github.com/Nick-0-7/LEETCODE/tree/master/3945-digit-frequency-score) |
 ## Number Theory
 |  |
@@ -282,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2515-shortest-distance-to-target-string-in-a-circular-array](https://github.com/Nick-0-7/LEETCODE/tree/master/2515-shortest-distance-to-target-string-in-a-circular-array) |
 | [3114-latest-time-you-can-obtain-after-replacing-characters](https://github.com/Nick-0-7/LEETCODE/tree/master/3114-latest-time-you-can-obtain-after-replacing-characters) |
 | [3168-minimum-number-of-chairs-in-a-waiting-room](https://github.com/Nick-0-7/LEETCODE/tree/master/3168-minimum-number-of-chairs-in-a-waiting-room) |
+| [3894-traffic-signal-color](https://github.com/Nick-0-7/LEETCODE/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -339,6 +341,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Nick-0-7/LEETCODE/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3168-minimum-number-of-chairs-in-a-waiting-room](https://github.com/Nick-0-7/LEETCODE/tree/master/3168-minimum-number-of-chairs-in-a-waiting-room) |
 | [3842-toggle-light-bulbs](https://github.com/Nick-0-7/LEETCODE/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Nick-0-7/LEETCODE/tree/master/3894-traffic-signal-color) |
 ## Counting
 |  |
 | ------- |
