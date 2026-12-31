@@ -411,4 +411,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0240-search-a-2d-matrix-ii](https://github.com/Nick-0-7/LEETCODE/tree/master/0240-search-a-2d-matrix-ii) |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1791-find-center-of-star-graph](https://github.com/Nick-0-7/LEETCODE/tree/main/1791-find-center-of-star-graph/) | Easy |
 <!---LeetCode Topics End-->
