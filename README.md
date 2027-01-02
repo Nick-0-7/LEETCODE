@@ -173,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Nick-0-7/LEETCODE/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Nick-0-7/LEETCODE/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/Nick-0-7/LEETCODE/tree/master/0645-set-mismatch) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Nick-0-7/LEETCODE/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/Nick-0-7/LEETCODE/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/Nick-0-7/LEETCODE/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/Nick-0-7/LEETCODE/tree/master/2273-find-resultant-array-after-removing-anagrams) |
@@ -276,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1003-check-if-word-is-valid-after-substitutions](https://github.com/Nick-0-7/LEETCODE/tree/master/1003-check-if-word-is-valid-after-substitutions) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Nick-0-7/LEETCODE/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1736-latest-time-by-replacing-hidden-digits](https://github.com/Nick-0-7/LEETCODE/tree/master/1736-latest-time-by-replacing-hidden-digits) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Nick-0-7/LEETCODE/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/Nick-0-7/LEETCODE/tree/master/1844-replace-all-digits-with-characters) |
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/Nick-0-7/LEETCODE/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/Nick-0-7/LEETCODE/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
